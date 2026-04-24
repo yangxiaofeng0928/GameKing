@@ -1,0 +1,53 @@
+# Unity
+[Tt]emp/
+[Tt]emp/
+[Ll]ibrary/
+[Bb]uild/
+[Bb]uilds/
+[Oo]bj/
+*.stackdump
+*.log
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.userprefs
+*.suo
+*.user
+*.sln
+*.csproj.user
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Unity special
+*.unitypackage
+*.asset
+*.mat
+*.png
+*.jpg
+*.prefab
+
+# Build outputs
+*.apk
+*.aab
+*.ipa
+*.app
+
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Android
+*.iml
+local.properties
+*.keystore
+*.jks
