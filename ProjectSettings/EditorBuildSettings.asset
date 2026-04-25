@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 13960, guid: 0000000000000000b000000000000000, type: 0}
+  m_Name: 
+  m_EditorExtensionGUID: 
+  m_buildTargets:
+  - m_BuildTarget: Android
+    m_BuildTargetExtensionData: 
+    m_BuildTargetDisplayName: Android
+    m_BuildTargetEnabled: 1
+    m_BuildTargetGroup: Android
+  - m_BuildTarget: WebGL
+    m_BuildTargetExtensionData: 
+    m_BuildTargetDisplayName: WebGL
+    m_BuildTargetEnabled: 1
+    m_BuildTargetGroup: WebGL
+  m_BuildTargetGroups:
+  - m_BuildTargetGroup: Android
+  - m_BuildTargetGroup: WebGL
+  m_Scenes:
+  - m_Guid: 4f2f2ad0d2e744c6809ac938a76e27a1
+    m_Enabled: 1
+    m_Path: Assets/Scenes/MainScene.unity

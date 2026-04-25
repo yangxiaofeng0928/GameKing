@@ -29,7 +29,7 @@ Thumbs.db
 
 # Unity special
 *.unitypackage
-*.asset
+# *.asset  # too broad - track ProjectSettings individually
 *.mat
 *.png
 *.jpg
